@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T07:38:01.649346+00:00",
+  "generatedAt": "2026-11-29T17:56:42.341478+00:00",
   "items": [
     {
       "providerId": "aptv",
@@ -6524,6 +6524,11 @@
     {
       "providerId": "vbskycn",
       "tvgId": "1",
+      "name": "浙江教科影视"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "1",
       "name": "浙江钱江频道"
     },
     {
@@ -6604,11 +6609,6 @@
     {
       "providerId": "vbskycn",
       "tvgId": "1",
-      "name": "电影贺岁"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "1",
       "name": "电影高分动作"
     },
     {
@@ -6630,6 +6630,11 @@
       "providerId": "vbskycn",
       "tvgId": "1996年春晚",
       "name": "1996年春晚"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "2",
+      "name": "浙江新闻"
     },
     {
       "providerId": "vbskycn",
@@ -6699,12 +6704,7 @@
     {
       "providerId": "vbskycn",
       "tvgId": "3",
-      "name": "浙江民生"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "AMC音乐",
-      "name": "AMC音乐"
+      "name": "浙江国际"
     },
     {
       "providerId": "vbskycn",
@@ -6730,11 +6730,6 @@
       "providerId": "vbskycn",
       "tvgId": "CGTN阿语",
       "name": "CGTN阿语"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "CHC电影",
-      "name": "CHC电影"
     },
     {
       "providerId": "vbskycn",
@@ -6828,16 +6823,6 @@
     },
     {
       "providerId": "vbskycn",
-      "tvgId": "云南娱乐",
-      "name": "云南娱乐"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "云南都市",
-      "name": "云南都市"
-    },
-    {
-      "providerId": "vbskycn",
       "tvgId": "云和新闻综合",
       "name": "云和新闻综合"
     },
@@ -6855,11 +6840,6 @@
       "providerId": "vbskycn",
       "tvgId": "亳州农村",
       "name": "亳州农村"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "人间卫视",
-      "name": "人间卫视"
     },
     {
       "providerId": "vbskycn",
@@ -6968,11 +6948,6 @@
     },
     {
       "providerId": "vbskycn",
-      "tvgId": "南宁都市生活",
-      "name": "南宁都市生活"
-    },
-    {
-      "providerId": "vbskycn",
       "tvgId": "双辽",
       "name": "双辽"
     },
@@ -7005,11 +6980,6 @@
       "providerId": "vbskycn",
       "tvgId": "名侦探柯南",
       "name": "名侦探柯南"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "名山综合",
-      "name": "名山综合"
     },
     {
       "providerId": "vbskycn",
@@ -7208,11 +7178,6 @@
     },
     {
       "providerId": "vbskycn",
-      "tvgId": "广德生活",
-      "name": "广德生活"
-    },
-    {
-      "providerId": "vbskycn",
       "tvgId": "广西国际",
       "name": "广西国际"
     },
@@ -7293,11 +7258,6 @@
     },
     {
       "providerId": "vbskycn",
-      "tvgId": "文化精品",
-      "name": "CCTV文化精品"
-    },
-    {
-      "providerId": "vbskycn",
       "tvgId": "文山州公共",
       "name": "文山州公共"
     },
@@ -7343,11 +7303,6 @@
     },
     {
       "providerId": "vbskycn",
-      "tvgId": "新闻综合",
-      "name": "新闻综合"
-    },
-    {
-      "providerId": "vbskycn",
       "tvgId": "无心法师",
       "name": "无心法师"
     },
@@ -7368,13 +7323,13 @@
     },
     {
       "providerId": "vbskycn",
-      "tvgId": "普陀新闻综合",
+      "tvgId": "普陀电视台",
       "name": "普陀电视台"
     },
     {
       "providerId": "vbskycn",
       "tvgId": "更新时间",
-      "name": "2026-11-29 12:10:02"
+      "name": "2026-11-30 00:13:26"
     },
     {
       "providerId": "vbskycn",
@@ -7390,11 +7345,6 @@
       "providerId": "vbskycn",
       "tvgId": "李连杰电影",
       "name": "李连杰电影"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "来宾综合",
-      "name": "来宾综合"
     },
     {
       "providerId": "vbskycn",
@@ -7433,11 +7383,6 @@
     },
     {
       "providerId": "vbskycn",
-      "tvgId": "梨园",
-      "name": "梨园"
-    },
-    {
-      "providerId": "vbskycn",
       "tvgId": "楚汉骄雄",
       "name": "楚汉骄雄"
     },
@@ -7450,6 +7395,16 @@
       "providerId": "vbskycn",
       "tvgId": "武侠电影",
       "name": "武侠电影"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "武进新闻",
+      "name": "武进新闻"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "武进生活",
+      "name": "武进生活"
     },
     {
       "providerId": "vbskycn",
@@ -7548,11 +7503,6 @@
     },
     {
       "providerId": "vbskycn",
-      "tvgId": "浙江国际",
-      "name": "浙江国际"
-    },
-    {
-      "providerId": "vbskycn",
       "tvgId": "浙江少儿",
       "name": "浙江少儿"
     },
@@ -7560,11 +7510,6 @@
       "providerId": "vbskycn",
       "tvgId": "浙江教科",
       "name": "浙江教科"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "浙江教科影视",
-      "name": "浙江教科影视"
     },
     {
       "providerId": "vbskycn",
@@ -7578,8 +7523,8 @@
     },
     {
       "providerId": "vbskycn",
-      "tvgId": "浙江新闻频道",
-      "name": "浙江新闻"
+      "tvgId": "浙江民生",
+      "name": "浙江民生"
     },
     {
       "providerId": "vbskycn",
@@ -7828,11 +7773,6 @@
     },
     {
       "providerId": "vbskycn",
-      "tvgId": "荆门新闻综合",
-      "name": "荆门新闻综合"
-    },
-    {
-      "providerId": "vbskycn",
       "tvgId": "荥经综合",
       "name": "荥经综合"
     },
@@ -7993,13 +7933,8 @@
     },
     {
       "providerId": "vbskycn",
-      "tvgId": "镇江新闻综合",
-      "name": "镇江新闻综合"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "长子综合",
-      "name": "长子综合"
+      "tvgId": "镇江二套社会民生",
+      "name": "镇江二套社会民生"
     },
     {
       "providerId": "vbskycn",
@@ -8018,18 +7953,23 @@
     },
     {
       "providerId": "vbskycn",
-      "tvgId": "陕西新闻咨询",
-      "name": "陕西新闻咨询"
+      "tvgId": "陕西秦腔",
+      "name": "陕西秦腔"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "陕西都市青春",
+      "name": "陕西都市青春"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "陕西银龄",
+      "name": "陕西银龄"
     },
     {
       "providerId": "vbskycn",
       "tvgId": "雅安新闻综合",
       "name": "雅安新闻综合"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "青川综合",
-      "name": "青川综合"
     },
     {
       "providerId": "vbskycn",
@@ -8040,16 +7980,6 @@
       "providerId": "vbskycn",
       "tvgId": "靖宇",
       "name": "靖宇"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "韩国EBS少儿",
-      "name": "韩国EBS少儿"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "音乐欣赏",
-      "name": "音乐欣赏"
     },
     {
       "providerId": "vbskycn",
