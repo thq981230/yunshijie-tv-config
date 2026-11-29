@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T23:43:53.222512+00:00",
+  "generatedAt": "2026-11-29T07:38:01.649346+00:00",
   "items": [
     {
       "providerId": "aptv",
@@ -350,11 +350,6 @@
       "providerId": "chinaiptv",
       "tvgId": "Bloomberg TV Asia",
       "name": "Bloomberg TV Asia"
-    },
-    {
-      "providerId": "chinaiptv",
-      "tvgId": "CGTN-News",
-      "name": "CGNT 新闻频道"
     },
     {
       "providerId": "chinaiptv",
@@ -6703,8 +6698,13 @@
     },
     {
       "providerId": "vbskycn",
-      "tvgId": "5",
-      "name": "浙江国际"
+      "tvgId": "3",
+      "name": "浙江民生"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "AMC音乐",
+      "name": "AMC音乐"
     },
     {
       "providerId": "vbskycn",
@@ -6755,6 +6755,11 @@
       "providerId": "vbskycn",
       "tvgId": "万州三峡移民",
       "name": "万州三峡移民"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "万荣综合",
+      "name": "万荣综合"
     },
     {
       "providerId": "vbskycn",
@@ -6900,6 +6905,11 @@
       "providerId": "vbskycn",
       "tvgId": "兵器科技",
       "name": "兵器科技"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "兵团五师双河影",
+      "name": "兵团五师双河影"
     },
     {
       "providerId": "vbskycn",
@@ -7168,6 +7178,11 @@
     },
     {
       "providerId": "vbskycn",
+      "tvgId": "平遥新闻综合",
+      "name": "平遥新闻综合"
+    },
+    {
+      "providerId": "vbskycn",
       "tvgId": "广元公共",
       "name": "广元公共"
     },
@@ -7359,7 +7374,7 @@
     {
       "providerId": "vbskycn",
       "tvgId": "更新时间",
-      "name": "2026-11-29 04:11:08"
+      "name": "2026-11-29 12:10:02"
     },
     {
       "providerId": "vbskycn",
@@ -7435,16 +7450,6 @@
       "providerId": "vbskycn",
       "tvgId": "武侠电影",
       "name": "武侠电影"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "武进新闻",
-      "name": "武进新闻"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "武进生活",
-      "name": "武进生活"
     },
     {
       "providerId": "vbskycn",
@@ -7543,6 +7548,11 @@
     },
     {
       "providerId": "vbskycn",
+      "tvgId": "浙江国际",
+      "name": "浙江国际"
+    },
+    {
+      "providerId": "vbskycn",
       "tvgId": "浙江少儿",
       "name": "浙江少儿"
     },
@@ -7570,11 +7580,6 @@
       "providerId": "vbskycn",
       "tvgId": "浙江新闻频道",
       "name": "浙江新闻"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "浙江民生",
-      "name": "浙江民生"
     },
     {
       "providerId": "vbskycn",
@@ -7608,7 +7613,7 @@
     },
     {
       "providerId": "vbskycn",
-      "tvgId": "浙江钱江都市",
+      "tvgId": "浙江钱江",
       "name": "浙江钱江"
     },
     {
@@ -7620,11 +7625,6 @@
       "providerId": "vbskycn",
       "tvgId": "海宁新闻综合",
       "name": "海宁新闻综合"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "海绵宝宝",
-      "name": "海绵宝宝"
     },
     {
       "providerId": "vbskycn",
@@ -7873,11 +7873,6 @@
     },
     {
       "providerId": "vbskycn",
-      "tvgId": "西安都市",
-      "name": "西安都市"
-    },
-    {
-      "providerId": "vbskycn",
       "tvgId": "西峰综合",
       "name": "西峰综合"
     },
@@ -8008,11 +8003,6 @@
     },
     {
       "providerId": "vbskycn",
-      "tvgId": "长影频道",
-      "name": "长影频道"
-    },
-    {
-      "providerId": "vbskycn",
       "tvgId": "长白山电视台",
       "name": "长白山电视台"
     },
@@ -8030,11 +8020,6 @@
       "providerId": "vbskycn",
       "tvgId": "陕西新闻咨询",
       "name": "陕西新闻咨询"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "陕西都市青春",
-      "name": "陕西都市青春"
     },
     {
       "providerId": "vbskycn",
