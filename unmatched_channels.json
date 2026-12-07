@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T17:57:40.102910+00:00",
+  "generatedAt": "2026-12-07T00:20:08.643397+00:00",
   "items": [
     {
       "providerId": "aptv",
@@ -1688,8 +1688,18 @@
     },
     {
       "providerId": "iptv_org_cn",
+      "tvgId": "FujianChildrensChannel.cn@SD",
+      "name": "Fujian Children's Channel"
+    },
+    {
+      "providerId": "iptv_org_cn",
       "tvgId": "FujianComprehensiveChannel.cn@SD",
       "name": "Fujian Comprehensive Channel"
+    },
+    {
+      "providerId": "iptv_org_cn",
+      "tvgId": "FujianStraitsTV.cn@SD",
+      "name": "Fujian Straits TV"
     },
     {
       "providerId": "iptv_org_cn",
@@ -2045,6 +2055,11 @@
       "providerId": "iptv_org_cn",
       "tvgId": "VoATVChina.cn@SD",
       "name": "VoA TV China (1080p)"
+    },
+    {
+      "providerId": "iptv_org_cn",
+      "tvgId": "XiamenStarTVChina.cn@SD",
+      "name": "Xiamen Star TV China"
     },
     {
       "providerId": "iptv_org_cn",
@@ -6574,6 +6589,16 @@
     {
       "providerId": "vbskycn",
       "tvgId": "1",
+      "name": "浙江教科影视"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "1",
+      "name": "浙江民生休闲"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "1",
       "name": "浙江钱江频道"
     },
     {
@@ -6650,6 +6675,11 @@
       "providerId": "vbskycn",
       "tvgId": "1",
       "name": "电影谍战片"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "1",
+      "name": "电影贺岁"
     },
     {
       "providerId": "vbskycn",
@@ -6743,13 +6773,8 @@
     },
     {
       "providerId": "vbskycn",
-      "tvgId": "4",
-      "name": "浙江少儿"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "4",
-      "name": "浙江新闻"
+      "tvgId": "AMC音乐",
+      "name": "AMC音乐"
     },
     {
       "providerId": "vbskycn",
@@ -6863,6 +6888,21 @@
     },
     {
       "providerId": "vbskycn",
+      "tvgId": "九台综合",
+      "name": "九台综合"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "云南娱乐",
+      "name": "云南娱乐"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "云南都市",
+      "name": "云南都市"
+    },
+    {
+      "providerId": "vbskycn",
       "tvgId": "云和新闻综合",
       "name": "云和新闻综合"
     },
@@ -6873,8 +6913,18 @@
     },
     {
       "providerId": "vbskycn",
+      "tvgId": "井研综合",
+      "name": "井研综合"
+    },
+    {
+      "providerId": "vbskycn",
       "tvgId": "亳州农村",
       "name": "亳州农村"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "人间卫视",
+      "name": "人间卫视"
     },
     {
       "providerId": "vbskycn",
@@ -6918,6 +6968,11 @@
     },
     {
       "providerId": "vbskycn",
+      "tvgId": "兵器科技",
+      "name": "兵器科技"
+    },
+    {
+      "providerId": "vbskycn",
       "tvgId": "兵团五师双河影",
       "name": "兵团五师双河影"
     },
@@ -6958,11 +7013,6 @@
     },
     {
       "providerId": "vbskycn",
-      "tvgId": "南京教科",
-      "name": "南京教科"
-    },
-    {
-      "providerId": "vbskycn",
       "tvgId": "南京新闻综合",
       "name": "南京新闻综合"
     },
@@ -6988,8 +7038,18 @@
     },
     {
       "providerId": "vbskycn",
+      "tvgId": "古县综合",
+      "name": "古县综合"
+    },
+    {
+      "providerId": "vbskycn",
       "tvgId": "古天乐电影",
       "name": "古天乐电影"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "句容党建",
+      "name": "句容党建"
     },
     {
       "providerId": "vbskycn",
@@ -7010,6 +7070,11 @@
       "providerId": "vbskycn",
       "tvgId": "名山综合",
       "name": "名山综合"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "周星驰电影",
+      "name": "周星驰电影"
     },
     {
       "providerId": "vbskycn",
@@ -7083,8 +7148,18 @@
     },
     {
       "providerId": "vbskycn",
+      "tvgId": "天祝综合",
+      "name": "天祝综合"
+    },
+    {
+      "providerId": "vbskycn",
       "tvgId": "太谷新闻综合",
       "name": "太谷新闻综合"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "夹江新闻综合",
+      "name": "夹江新闻综合"
     },
     {
       "providerId": "vbskycn",
@@ -7100,6 +7175,11 @@
       "providerId": "vbskycn",
       "tvgId": "宇宙科幻合集",
       "name": "宇宙科幻合集"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "定襄综合",
+      "name": "定襄综合"
     },
     {
       "providerId": "vbskycn",
@@ -7148,16 +7228,6 @@
     },
     {
       "providerId": "vbskycn",
-      "tvgId": "广元公共",
-      "name": "广元公共"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "广元综合",
-      "name": "广元综合"
-    },
-    {
-      "providerId": "vbskycn",
       "tvgId": "广安公共",
       "name": "广安公共"
     },
@@ -7173,6 +7243,16 @@
     },
     {
       "providerId": "vbskycn",
+      "tvgId": "广德生活",
+      "name": "广德生活"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "广西国际",
+      "name": "广西国际"
+    },
+    {
+      "providerId": "vbskycn",
       "tvgId": "庆元新闻综合",
       "name": "庆元新闻综合"
     },
@@ -7180,6 +7260,11 @@
       "providerId": "vbskycn",
       "tvgId": "庆元新闻综合",
       "name": "庆元综合"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "延边2",
+      "name": "延边2"
     },
     {
       "providerId": "vbskycn",
@@ -7200,6 +7285,21 @@
       "providerId": "vbskycn",
       "tvgId": "强森电影",
       "name": "强森电影"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "德惠综合",
+      "name": "德惠综合"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "怀仁综合",
+      "name": "怀仁综合"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "怀旧剧场",
+      "name": "CCTV怀旧剧场"
     },
     {
       "providerId": "vbskycn",
@@ -7225,6 +7325,11 @@
       "providerId": "vbskycn",
       "tvgId": "敦化一套",
       "name": "敦化一套"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "文化精品",
+      "name": "CCTV文化精品"
     },
     {
       "providerId": "vbskycn",
@@ -7293,13 +7398,18 @@
     },
     {
       "providerId": "vbskycn",
+      "tvgId": "晋江电视台",
+      "name": "晋江电视台"
+    },
+    {
+      "providerId": "vbskycn",
       "tvgId": "普陀电视台",
       "name": "普陀电视台"
     },
     {
       "providerId": "vbskycn",
       "tvgId": "更新时间",
-      "name": "2026-12-07 00:13:23"
+      "name": "2026-12-07 06:13:06"
     },
     {
       "providerId": "vbskycn",
@@ -7328,6 +7438,11 @@
     },
     {
       "providerId": "vbskycn",
+      "tvgId": "林正英电影",
+      "name": "林正英电影"
+    },
+    {
+      "providerId": "vbskycn",
       "tvgId": "枪战电影",
       "name": "枪战电影"
     },
@@ -7343,6 +7458,11 @@
     },
     {
       "providerId": "vbskycn",
+      "tvgId": "梨园",
+      "name": "梨园"
+    },
+    {
+      "providerId": "vbskycn",
       "tvgId": "楚汉骄雄",
       "name": "楚汉骄雄"
     },
@@ -7355,16 +7475,6 @@
       "providerId": "vbskycn",
       "tvgId": "武侠电影",
       "name": "武侠电影"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "武进新闻",
-      "name": "武进新闻"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "武进生活",
-      "name": "武进生活"
     },
     {
       "providerId": "vbskycn",
@@ -7408,6 +7518,11 @@
     },
     {
       "providerId": "vbskycn",
+      "tvgId": "汾西综合",
+      "name": "汾西综合"
+    },
+    {
+      "providerId": "vbskycn",
       "tvgId": "沈腾电影",
       "name": "沈腾电影"
     },
@@ -7443,6 +7558,11 @@
     },
     {
       "providerId": "vbskycn",
+      "tvgId": "津南一套",
+      "name": "津南一套"
+    },
+    {
+      "providerId": "vbskycn",
       "tvgId": "活佛济公3",
       "name": "活佛济公3"
     },
@@ -7463,13 +7583,13 @@
     },
     {
       "providerId": "vbskycn",
-      "tvgId": "浙江教科",
-      "name": "浙江教科"
+      "tvgId": "浙江少儿",
+      "name": "浙江少儿"
     },
     {
       "providerId": "vbskycn",
-      "tvgId": "浙江教科影视",
-      "name": "浙江教科影视"
+      "tvgId": "浙江教科",
+      "name": "浙江教科"
     },
     {
       "providerId": "vbskycn",
@@ -7483,13 +7603,13 @@
     },
     {
       "providerId": "vbskycn",
-      "tvgId": "浙江民生",
-      "name": "浙江民生"
+      "tvgId": "浙江新闻频道",
+      "name": "浙江新闻"
     },
     {
       "providerId": "vbskycn",
-      "tvgId": "浙江民生休闲",
-      "name": "浙江民生休闲"
+      "tvgId": "浙江民生",
+      "name": "浙江民生"
     },
     {
       "providerId": "vbskycn",
@@ -7518,7 +7638,7 @@
     },
     {
       "providerId": "vbskycn",
-      "tvgId": "浙江钱江",
+      "tvgId": "浙江钱江都市",
       "name": "浙江钱江"
     },
     {
@@ -7530,6 +7650,11 @@
       "providerId": "vbskycn",
       "tvgId": "海宁新闻综合",
       "name": "海宁新闻综合"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "海绵宝宝",
+      "name": "海绵宝宝"
     },
     {
       "providerId": "vbskycn",
@@ -7638,6 +7763,11 @@
     },
     {
       "providerId": "vbskycn",
+      "tvgId": "祁门综合",
+      "name": "祁门综合"
+    },
+    {
+      "providerId": "vbskycn",
       "tvgId": "福州少儿",
       "name": "福州少儿"
     },
@@ -7645,6 +7775,16 @@
       "providerId": "vbskycn",
       "tvgId": "福州生活",
       "name": "福州生活"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "福建公共",
+      "name": "福建公共"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "福建旅游",
+      "name": "福建旅游"
     },
     {
       "providerId": "vbskycn",
@@ -7720,6 +7860,11 @@
       "providerId": "vbskycn",
       "tvgId": "苏州社会经济",
       "name": "苏州社会经济"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "荆门新闻综合",
+      "name": "荆门新闻综合"
     },
     {
       "providerId": "vbskycn",
@@ -7883,6 +8028,16 @@
     },
     {
       "providerId": "vbskycn",
+      "tvgId": "镇江新闻综合",
+      "name": "镇江新闻综合"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "长子综合",
+      "name": "长子综合"
+    },
+    {
+      "providerId": "vbskycn",
       "tvgId": "长白山电视台",
       "name": "长白山电视台"
     },
@@ -7903,6 +8058,11 @@
     },
     {
       "providerId": "vbskycn",
+      "tvgId": "青川综合",
+      "name": "青川综合"
+    },
+    {
+      "providerId": "vbskycn",
       "tvgId": "青田电视台",
       "name": "青田电视台"
     },
@@ -7913,8 +8073,18 @@
     },
     {
       "providerId": "vbskycn",
+      "tvgId": "韩国EBS少儿",
+      "name": "韩国EBS少儿"
+    },
+    {
+      "providerId": "vbskycn",
       "tvgId": "风云剧场",
       "name": "风云剧场"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "风云音乐",
+      "name": "风云音乐"
     },
     {
       "providerId": "vbskycn",
@@ -12714,7 +12884,7 @@
     {
       "providerId": "zwc_alive",
       "tvgId": "",
-      "name": "[session-af49c8b5]"
+      "name": "[session-bc418ca0]"
     },
     {
       "providerId": "zwc_alive",
