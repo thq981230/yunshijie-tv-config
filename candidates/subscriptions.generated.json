@@ -1223,24 +1223,6 @@
       "channelId": "cctv5",
       "sources": [
         {
-          "id": "sub-chinaiptv-cctv5-86d8054824",
-          "channelId": "cctv5",
-          "protocol": "HLS",
-          "type": "STATIC",
-          "url": "https://hlslive1-bd-w4.a.bdydns.com/live/hls_cdrm/enc1/av1/cctv5plus/1080p/index.m3u8",
-          "priority": 10,
-          "quality": "AUTO",
-          "enabled": true,
-          "sourceClass": "COMMUNITY_SOURCE",
-          "providerId": "chinaiptv",
-          "sourceProviders": [
-            "chinaiptv"
-          ],
-          "matchMethod": "alias",
-          "matchConfidence": 0.98,
-          "headers": {}
-        },
-        {
           "id": "sub-burningc4-cctv5-c61547f03b",
           "channelId": "cctv5",
           "protocol": "HLS",
@@ -2360,6 +2342,24 @@
             "burningc4"
           ],
           "matchMethod": "tvg-id",
+          "matchConfidence": 1.0,
+          "headers": {}
+        },
+        {
+          "id": "sub-zwc_alive-cctv8-38cce04ebd",
+          "channelId": "cctv8",
+          "protocol": "HLS",
+          "type": "STATIC",
+          "url": "https://tv.cry33.com/ys4k.php?id=8k",
+          "priority": 20,
+          "quality": "AUTO",
+          "enabled": true,
+          "sourceClass": "COMMUNITY_SOURCE",
+          "providerId": "zwc_alive",
+          "sourceProviders": [
+            "zwc_alive"
+          ],
+          "matchMethod": "normalized-name",
           "matchConfidence": 1.0,
           "headers": {}
         },
@@ -6940,6 +6940,7 @@
           "providerId": "fanmingming",
           "sourceProviders": [
             "fanmingming",
+            "zwc_alive",
             "suxuang"
           ],
           "matchMethod": "normalized-name",
@@ -9473,11 +9474,11 @@
       "channelId": "sat122",
       "sources": [
         {
-          "id": "sub-chinaiptv-sat122-f88c300451",
+          "id": "sub-chinaiptv-sat122-8c47818a8d",
           "channelId": "sat122",
           "protocol": "HLS",
           "type": "STATIC",
-          "url": "http://p2.ioioz.com/videojs.php?id=https://sjlivecdn9.cbg.cn/202612190105/app_2/_definst_/ls_2.stream/chunklist.m3u8",
+          "url": "http://p2.ioioz.com/videojs.php?id=https://sjlivecdn9.cbg.cn/202612190600/app_2/_definst_/ls_2.stream/chunklist.m3u8",
           "priority": 10,
           "quality": "AUTO",
           "enabled": true,
@@ -10096,11 +10097,11 @@
       "channelId": "sat125",
       "sources": [
         {
-          "id": "sub-chinaiptv-sat125-13e5b1b87d",
+          "id": "sub-chinaiptv-sat125-10c4e7a8f2",
           "channelId": "sat125",
           "protocol": "HLS",
           "type": "STATIC",
-          "url": "http://p2.ioioz.com/xgplayer.php?id=https://hwapi.yntv.net/ew265l/z1z6s5.m3u8",
+          "url": "https://hwapi.yntv.net/ew265l/z1z6s5.m3u8",
           "priority": 10,
           "quality": "AUTO",
           "enabled": true,
@@ -10415,11 +10416,11 @@
       "channelId": "sat127",
       "sources": [
         {
-          "id": "sub-chinaiptv-sat127-d6131817db",
+          "id": "sub-chinaiptv-sat127-71d645d2d9",
           "channelId": "sat127",
           "protocol": "HLS",
           "type": "STATIC",
-          "url": "http://stream.snrtv.com/sxbc-star-iloQT3.m3u8",
+          "url": "http://stream.snrtv.com/sxbc-star-rtzFKL.m3u8",
           "priority": 10,
           "quality": "AUTO",
           "enabled": true,
