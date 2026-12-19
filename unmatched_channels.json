@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T05:23:32.467483+00:00",
+  "generatedAt": "2026-12-19T12:25:32.566035+00:00",
   "items": [
     {
       "providerId": "aptv",
@@ -6673,96 +6673,6 @@
     },
     {
       "providerId": "vbskycn",
-      "tvgId": "1993年春晚",
-      "name": "1993年春晚"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "1994年春晚",
-      "name": "1994年春晚"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "1995年春晚",
-      "name": "1995年春晚"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "1996年春晚",
-      "name": "1996年春晚"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "2000年春晚",
-      "name": "2000年春晚"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "2001年春晚",
-      "name": "2001年春晚"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "2002年春晚",
-      "name": "2002年春晚"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "2003年春晚",
-      "name": "2003年春晚"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "2004年春晚",
-      "name": "2004年春晚"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "2005年春晚",
-      "name": "2005年春晚"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "2006年春晚",
-      "name": "2006年春晚"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "2007年春晚",
-      "name": "2007年春晚"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "2009年春晚",
-      "name": "2009年春晚"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "2010年春晚",
-      "name": "2010年春晚"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "2013年春晚",
-      "name": "2013年春晚"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "2014年春晚",
-      "name": "2014年春晚"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "2018年春晚",
-      "name": "2018年春晚"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "4",
-      "name": "浙江国际"
-    },
-    {
-      "providerId": "vbskycn",
       "tvgId": "AMC音乐",
       "name": "AMC音乐"
     },
@@ -6800,6 +6710,11 @@
       "providerId": "vbskycn",
       "tvgId": "七台河新闻综合",
       "name": "七台河新闻综合"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "万州三峡移民",
+      "name": "万州三峡移民"
     },
     {
       "providerId": "vbskycn",
@@ -7068,8 +6983,28 @@
     },
     {
       "providerId": "vbskycn",
+      "tvgId": "哈尔滨影视",
+      "name": "哈尔滨影视"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "哈尔滨新闻综合",
+      "name": "哈尔滨新闻综合"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "哈尔滨生活",
+      "name": "哈尔滨生活"
+    },
+    {
+      "providerId": "vbskycn",
       "tvgId": "哈尔滨资讯",
       "name": "哈尔滨资讯"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "哈尔滨都市咨询",
+      "name": "哈尔滨都市咨询"
     },
     {
       "providerId": "vbskycn",
@@ -7363,13 +7298,13 @@
     },
     {
       "providerId": "vbskycn",
-      "tvgId": "普陀电视台",
+      "tvgId": "普陀新闻综合",
       "name": "普陀电视台"
     },
     {
       "providerId": "vbskycn",
       "tvgId": "更新时间",
-      "name": "2026-12-19 12:08:34"
+      "name": "2026-12-19 18:08:55"
     },
     {
       "providerId": "vbskycn",
@@ -7468,11 +7403,6 @@
     },
     {
       "providerId": "vbskycn",
-      "tvgId": "江津新闻",
-      "name": "江津新闻"
-    },
-    {
-      "providerId": "vbskycn",
       "tvgId": "汪清",
       "name": "汪清"
     },
@@ -7480,11 +7410,6 @@
       "providerId": "vbskycn",
       "tvgId": "汪清综合",
       "name": "汪清综合"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "汶川新闻综合",
-      "name": "汶川新闻综合"
     },
     {
       "providerId": "vbskycn",
@@ -7540,6 +7465,11 @@
       "providerId": "vbskycn",
       "tvgId": "浙江公共新闻",
       "name": "浙江公共新闻"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "浙江国际",
+      "name": "浙江国际"
     },
     {
       "providerId": "vbskycn",
@@ -7703,6 +7633,11 @@
     },
     {
       "providerId": "vbskycn",
+      "tvgId": "甘南县综合",
+      "name": "甘南县综合"
+    },
+    {
+      "providerId": "vbskycn",
       "tvgId": "甘孜综合",
       "name": "甘孜综合"
     },
@@ -7765,16 +7700,6 @@
       "providerId": "vbskycn",
       "tvgId": "第一剧场",
       "name": "CCTV第一剧场"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "绍兴公共",
-      "name": "绍兴公共"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "绍兴公共",
-      "name": "绍兴电视台公共"
     },
     {
       "providerId": "vbskycn",
@@ -7845,6 +7770,11 @@
       "providerId": "vbskycn",
       "tvgId": "荥阳综合",
       "name": "荥阳综合"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "营山电视台",
+      "name": "营山电视台"
     },
     {
       "providerId": "vbskycn",
@@ -8065,16 +7995,6 @@
       "providerId": "vbskycn",
       "tvgId": "黄渤电影",
       "name": "黄渤电影"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "黑龙江文体",
-      "name": "黑龙江文体"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "黑龙江都市",
-      "name": "黑龙江都市"
     },
     {
       "providerId": "vbskycn",
