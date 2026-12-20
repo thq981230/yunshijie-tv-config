@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T05:13:28.130158+00:00",
+  "generatedAt": "2026-12-20T12:31:27.189757+00:00",
   "items": [
     {
       "providerId": "aptv",
@@ -6584,11 +6584,6 @@
     {
       "providerId": "vbskycn",
       "tvgId": "1",
-      "name": "浙江民生休闲"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "1",
       "name": "浙江钱江频道"
     },
     {
@@ -7388,13 +7383,13 @@
     },
     {
       "providerId": "vbskycn",
-      "tvgId": "普陀电视台",
+      "tvgId": "普陀新闻综合",
       "name": "普陀电视台"
     },
     {
       "providerId": "vbskycn",
       "tvgId": "更新时间",
-      "name": "2026-12-20 12:08:39"
+      "name": "2026-12-20 18:08:19"
     },
     {
       "providerId": "vbskycn",
@@ -7488,11 +7483,6 @@
     },
     {
       "providerId": "vbskycn",
-      "tvgId": "江津新闻",
-      "name": "江津新闻"
-    },
-    {
-      "providerId": "vbskycn",
       "tvgId": "汪清",
       "name": "汪清"
     },
@@ -7518,11 +7508,6 @@
     },
     {
       "providerId": "vbskycn",
-      "tvgId": "沐川综合",
-      "name": "沐川综合"
-    },
-    {
-      "providerId": "vbskycn",
       "tvgId": "河北农民",
       "name": "河北农民"
     },
@@ -7545,6 +7530,11 @@
       "providerId": "vbskycn",
       "tvgId": "洞头综合",
       "name": "洞头综合"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "津南一套",
+      "name": "津南一套"
     },
     {
       "providerId": "vbskycn",
@@ -7598,6 +7588,11 @@
     },
     {
       "providerId": "vbskycn",
+      "tvgId": "浙江民生休闲",
+      "name": "浙江民生休闲"
+    },
+    {
+      "providerId": "vbskycn",
       "tvgId": "浙江留学",
       "name": "浙江留学"
     },
@@ -7635,6 +7630,11 @@
       "providerId": "vbskycn",
       "tvgId": "海宁新闻综合",
       "name": "海宁新闻综合"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "海绵宝宝",
+      "name": "海绵宝宝"
     },
     {
       "providerId": "vbskycn",
@@ -7785,16 +7785,6 @@
       "providerId": "vbskycn",
       "tvgId": "第一剧场",
       "name": "CCTV第一剧场"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "绍兴公共",
-      "name": "绍兴公共"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "绍兴公共",
-      "name": "绍兴电视台公共"
     },
     {
       "providerId": "vbskycn",
@@ -8040,6 +8030,11 @@
       "providerId": "vbskycn",
       "tvgId": "雅安新闻综合",
       "name": "雅安新闻综合"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "青川综合",
+      "name": "青川综合"
     },
     {
       "providerId": "vbskycn",
