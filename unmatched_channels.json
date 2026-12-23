@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T10:18:59.442493+00:00",
+  "generatedAt": "2026-12-23T19:04:54.180174+00:00",
   "items": [
     {
       "providerId": "aptv",
@@ -350,6 +350,11 @@
       "providerId": "chinaiptv",
       "tvgId": "Bloomberg TV Asia",
       "name": "Bloomberg TV Asia"
+    },
+    {
+      "providerId": "chinaiptv",
+      "tvgId": "CGTN-News",
+      "name": "CGNT 新闻频道"
     },
     {
       "providerId": "chinaiptv",
@@ -6589,6 +6594,11 @@
     {
       "providerId": "vbskycn",
       "tvgId": "1",
+      "name": "浙江民生休闲"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "1",
       "name": "浙江钱江频道"
     },
     {
@@ -6699,7 +6709,12 @@
     {
       "providerId": "vbskycn",
       "tvgId": "2",
-      "name": "浙江国际"
+      "name": "浙江少儿"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "2",
+      "name": "浙江教科影视"
     },
     {
       "providerId": "vbskycn",
@@ -6765,6 +6780,11 @@
       "providerId": "vbskycn",
       "tvgId": "2018年春晚",
       "name": "2018年春晚"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "5",
+      "name": "浙江民生"
     },
     {
       "providerId": "vbskycn",
@@ -6900,11 +6920,6 @@
       "providerId": "vbskycn",
       "tvgId": "井研综合",
       "name": "井研综合"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "亳州农村",
-      "name": "亳州农村"
     },
     {
       "providerId": "vbskycn",
@@ -7208,11 +7223,6 @@
     },
     {
       "providerId": "vbskycn",
-      "tvgId": "广西国际",
-      "name": "广西国际"
-    },
-    {
-      "providerId": "vbskycn",
       "tvgId": "庆元新闻综合",
       "name": "庆元新闻综合"
     },
@@ -7250,6 +7260,11 @@
       "providerId": "vbskycn",
       "tvgId": "德惠综合",
       "name": "德惠综合"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "怀仁综合",
+      "name": "怀仁综合"
     },
     {
       "providerId": "vbskycn",
@@ -7349,7 +7364,7 @@
     {
       "providerId": "vbskycn",
       "tvgId": "更新时间",
-      "name": "2026-12-23 18:06:52"
+      "name": "2026-12-24 00:09:17"
     },
     {
       "providerId": "vbskycn",
@@ -7528,18 +7543,13 @@
     },
     {
       "providerId": "vbskycn",
-      "tvgId": "浙江少儿",
-      "name": "浙江少儿"
+      "tvgId": "浙江国际",
+      "name": "浙江国际"
     },
     {
       "providerId": "vbskycn",
       "tvgId": "浙江教科",
       "name": "浙江教科"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "浙江教科影视",
-      "name": "浙江教科影视"
     },
     {
       "providerId": "vbskycn",
@@ -7555,16 +7565,6 @@
       "providerId": "vbskycn",
       "tvgId": "浙江新闻频道",
       "name": "浙江新闻"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "浙江民生",
-      "name": "浙江民生"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "浙江民生休闲",
-      "name": "浙江民生休闲"
     },
     {
       "providerId": "vbskycn",
@@ -7715,11 +7715,6 @@
       "providerId": "vbskycn",
       "tvgId": "磐石",
       "name": "磐石"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "祁门综合",
-      "name": "祁门综合"
     },
     {
       "providerId": "vbskycn",
@@ -7993,8 +7988,8 @@
     },
     {
       "providerId": "vbskycn",
-      "tvgId": "长子综合",
-      "name": "长子综合"
+      "tvgId": "长影频道",
+      "name": "长影频道"
     },
     {
       "providerId": "vbskycn",
@@ -8033,11 +8028,6 @@
     },
     {
       "providerId": "vbskycn",
-      "tvgId": "音乐欣赏",
-      "name": "音乐欣赏"
-    },
-    {
-      "providerId": "vbskycn",
       "tvgId": "风云剧场",
       "name": "风云剧场"
     },
@@ -8060,6 +8050,11 @@
       "providerId": "vbskycn",
       "tvgId": "黑龙江文体",
       "name": "黑龙江文体"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "黑龙江都市",
+      "name": "黑龙江都市"
     },
     {
       "providerId": "vbskycn",
