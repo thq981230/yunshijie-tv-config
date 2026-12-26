@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T17:42:58.691084+00:00",
+  "generatedAt": "2026-12-26T21:58:40.535169+00:00",
   "items": [
     {
       "providerId": "aptv",
@@ -353,11 +353,6 @@
     },
     {
       "providerId": "chinaiptv",
-      "tvgId": "CGTN-News",
-      "name": "CGNT 新闻频道"
-    },
-    {
-      "providerId": "chinaiptv",
       "tvgId": "CTi News",
       "name": "CTi News"
     },
@@ -580,6 +575,11 @@
       "providerId": "chinaiptv",
       "tvgId": "金鹰卡通",
       "name": "金鹰卡通"
+    },
+    {
+      "providerId": "chinaiptv",
+      "tvgId": "金鹰纪实频道",
+      "name": "金鹰纪实频道"
     },
     {
       "providerId": "chinaiptv",
@@ -12779,7 +12779,7 @@
     {
       "providerId": "zwc_alive",
       "tvgId": "",
-      "name": "[session-8542c790]"
+      "name": "[session-484e0085]"
     }
   ]
 }
