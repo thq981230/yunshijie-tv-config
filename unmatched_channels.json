@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T18:46:48.485867+00:00",
+  "generatedAt": "2026-12-26T01:16:30.220403+00:00",
   "items": [
     {
       "providerId": "aptv",
@@ -350,11 +350,6 @@
       "providerId": "chinaiptv",
       "tvgId": "Bloomberg TV Asia",
       "name": "Bloomberg TV Asia"
-    },
-    {
-      "providerId": "chinaiptv",
-      "tvgId": "CGTN",
-      "name": "CGNT 记录频道"
     },
     {
       "providerId": "chinaiptv",
@@ -2105,11 +2100,6 @@
       "providerId": "iptv_org_cn",
       "tvgId": "XinjiangTV3.cn@SD",
       "name": "Xinjiang TV 3"
-    },
-    {
-      "providerId": "iptv_org_cn",
-      "tvgId": "XinjiangTV5.cn@SD",
-      "name": "Xinjiang TV 5"
     },
     {
       "providerId": "iptv_org_cn",
@@ -6768,6 +6758,16 @@
     },
     {
       "providerId": "vbskycn",
+      "tvgId": "78",
+      "name": "广东民生"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "AMC音乐",
+      "name": "AMC音乐"
+    },
+    {
+      "providerId": "vbskycn",
       "tvgId": "CGTN",
       "name": "CGTN"
     },
@@ -6950,16 +6950,6 @@
       "providerId": "vbskycn",
       "tvgId": "兴隆综合",
       "name": "兴隆综合"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "兵器科技",
-      "name": "兵器科技"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "兵团五师双河影",
-      "name": "兵团五师双河影"
     },
     {
       "providerId": "vbskycn",
@@ -7263,11 +7253,6 @@
     },
     {
       "providerId": "vbskycn",
-      "tvgId": "怀旧剧场",
-      "name": "CCTV怀旧剧场"
-    },
-    {
-      "providerId": "vbskycn",
       "tvgId": "怪兽电影",
       "name": "怪兽电影"
     },
@@ -7290,11 +7275,6 @@
       "providerId": "vbskycn",
       "tvgId": "敦化一套",
       "name": "敦化一套"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "文化精品",
-      "name": "CCTV文化精品"
     },
     {
       "providerId": "vbskycn",
@@ -7359,7 +7339,7 @@
     {
       "providerId": "vbskycn",
       "tvgId": "更新时间",
-      "name": "2026-12-26 00:08:57"
+      "name": "2026-12-26 06:06:17"
     },
     {
       "providerId": "vbskycn",
@@ -7438,11 +7418,6 @@
     },
     {
       "providerId": "vbskycn",
-      "tvgId": "武进生活",
-      "name": "武进生活"
-    },
-    {
-      "providerId": "vbskycn",
       "tvgId": "永嘉新闻综合",
       "name": "永嘉新闻综合"
     },
@@ -7470,6 +7445,11 @@
       "providerId": "vbskycn",
       "tvgId": "汪清综合",
       "name": "汪清综合"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "汶川新闻综合",
+      "name": "汶川新闻综合"
     },
     {
       "providerId": "vbskycn",
@@ -7613,6 +7593,11 @@
     },
     {
       "providerId": "vbskycn",
+      "tvgId": "海绵宝宝",
+      "name": "海绵宝宝"
+    },
+    {
+      "providerId": "vbskycn",
       "tvgId": "清河经济综艺",
       "name": "清河经济综艺"
     },
@@ -7728,23 +7713,8 @@
     },
     {
       "providerId": "vbskycn",
-      "tvgId": "福建公共",
-      "name": "福建公共"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "福建旅游",
-      "name": "福建旅游"
-    },
-    {
-      "providerId": "vbskycn",
       "tvgId": "笑看风云",
       "name": "笑看风云"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "第一剧场",
-      "name": "CCTV第一剧场"
     },
     {
       "providerId": "vbskycn",
@@ -7825,6 +7795,11 @@
       "providerId": "vbskycn",
       "tvgId": "荥阳综合",
       "name": "荥阳综合"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "营山电视台",
+      "name": "营山电视台"
     },
     {
       "providerId": "vbskycn",
@@ -7978,6 +7953,11 @@
     },
     {
       "providerId": "vbskycn",
+      "tvgId": "长子综合",
+      "name": "长子综合"
+    },
+    {
+      "providerId": "vbskycn",
       "tvgId": "长白山电视台",
       "name": "长白山电视台"
     },
@@ -8010,16 +7990,6 @@
       "providerId": "vbskycn",
       "tvgId": "韩国EBS少儿",
       "name": "韩国EBS少儿"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "风云剧场",
-      "name": "风云剧场"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "风云音乐",
-      "name": "风云音乐"
     },
     {
       "providerId": "vbskycn",
@@ -12824,7 +12794,7 @@
     {
       "providerId": "zwc_alive",
       "tvgId": "",
-      "name": "[session-2148b1b3]"
+      "name": "[session-8542c790]"
     }
   ]
 }
