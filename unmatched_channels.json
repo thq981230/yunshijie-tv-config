@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T05:55:49.111880+00:00",
+  "generatedAt": "2026-12-27T13:31:03.244083+00:00",
   "items": [
     {
       "providerId": "aptv",
@@ -6703,6 +6703,11 @@
     },
     {
       "providerId": "vbskycn",
+      "tvgId": "2",
+      "name": "浙江国际"
+    },
+    {
+      "providerId": "vbskycn",
       "tvgId": "2000年春晚",
       "name": "2000年春晚"
     },
@@ -6768,8 +6773,8 @@
     },
     {
       "providerId": "vbskycn",
-      "tvgId": "4",
-      "name": "浙江少儿"
+      "tvgId": "AMC音乐",
+      "name": "AMC音乐"
     },
     {
       "providerId": "vbskycn",
@@ -7333,13 +7338,13 @@
     },
     {
       "providerId": "vbskycn",
-      "tvgId": "普陀电视台",
+      "tvgId": "普陀新闻综合",
       "name": "普陀电视台"
     },
     {
       "providerId": "vbskycn",
       "tvgId": "更新时间",
-      "name": "2026-12-27 12:09:13"
+      "name": "2026-12-27 18:07:14"
     },
     {
       "providerId": "vbskycn",
@@ -7443,11 +7448,6 @@
     },
     {
       "providerId": "vbskycn",
-      "tvgId": "江津新闻",
-      "name": "江津新闻"
-    },
-    {
-      "providerId": "vbskycn",
       "tvgId": "汪清",
       "name": "汪清"
     },
@@ -7455,6 +7455,11 @@
       "providerId": "vbskycn",
       "tvgId": "汪清综合",
       "name": "汪清综合"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "汶川新闻综合",
+      "name": "汶川新闻综合"
     },
     {
       "providerId": "vbskycn",
@@ -7513,8 +7518,8 @@
     },
     {
       "providerId": "vbskycn",
-      "tvgId": "浙江国际",
-      "name": "浙江国际"
+      "tvgId": "浙江少儿",
+      "name": "浙江少儿"
     },
     {
       "providerId": "vbskycn",
@@ -7580,6 +7585,11 @@
       "providerId": "vbskycn",
       "tvgId": "浙江钱江都市",
       "name": "浙江钱江都市"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "浙江钱江都市",
+      "name": "钱江都市"
     },
     {
       "providerId": "vbskycn",
@@ -7708,16 +7718,6 @@
     },
     {
       "providerId": "vbskycn",
-      "tvgId": "绍兴公共",
-      "name": "绍兴公共"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "绍兴公共",
-      "name": "绍兴电视台公共"
-    },
-    {
-      "providerId": "vbskycn",
       "tvgId": "缙云新闻综合",
       "name": "缙云新闻综合"
     },
@@ -7805,6 +7805,11 @@
       "providerId": "vbskycn",
       "tvgId": "衢江新闻综合",
       "name": "衢江新闻综合"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "西峰综合",
+      "name": "西峰综合"
     },
     {
       "providerId": "vbskycn",
@@ -7965,6 +7970,11 @@
       "providerId": "vbskycn",
       "tvgId": "靖宇",
       "name": "靖宇"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "韩国EBS少儿",
+      "name": "韩国EBS少儿"
     },
     {
       "providerId": "vbskycn",
