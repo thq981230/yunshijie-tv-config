@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T13:31:03.244083+00:00",
+  "generatedAt": "2026-12-27T19:51:05.856466+00:00",
   "items": [
     {
       "providerId": "aptv",
@@ -6589,11 +6589,6 @@
     {
       "providerId": "vbskycn",
       "tvgId": "1",
-      "name": "浙江民生休闲"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "1",
       "name": "浙江钱江频道"
     },
     {
@@ -6703,11 +6698,6 @@
     },
     {
       "providerId": "vbskycn",
-      "tvgId": "2",
-      "name": "浙江国际"
-    },
-    {
-      "providerId": "vbskycn",
       "tvgId": "2000年春晚",
       "name": "2000年春晚"
     },
@@ -6770,11 +6760,6 @@
       "providerId": "vbskycn",
       "tvgId": "2018年春晚",
       "name": "2018年春晚"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "AMC音乐",
-      "name": "AMC音乐"
     },
     {
       "providerId": "vbskycn",
@@ -7338,13 +7323,13 @@
     },
     {
       "providerId": "vbskycn",
-      "tvgId": "普陀新闻综合",
+      "tvgId": "普陀电视台",
       "name": "普陀电视台"
     },
     {
       "providerId": "vbskycn",
       "tvgId": "更新时间",
-      "name": "2026-12-27 18:07:14"
+      "name": "2026-12-28 00:09:03"
     },
     {
       "providerId": "vbskycn",
@@ -7448,6 +7433,11 @@
     },
     {
       "providerId": "vbskycn",
+      "tvgId": "江津新闻",
+      "name": "江津新闻"
+    },
+    {
+      "providerId": "vbskycn",
       "tvgId": "汪清",
       "name": "汪清"
     },
@@ -7518,6 +7508,11 @@
     },
     {
       "providerId": "vbskycn",
+      "tvgId": "浙江国际",
+      "name": "浙江国际"
+    },
+    {
+      "providerId": "vbskycn",
       "tvgId": "浙江少儿",
       "name": "浙江少儿"
     },
@@ -7553,6 +7548,11 @@
     },
     {
       "providerId": "vbskycn",
+      "tvgId": "浙江民生休闲",
+      "name": "浙江民生休闲"
+    },
+    {
+      "providerId": "vbskycn",
       "tvgId": "浙江留学",
       "name": "浙江留学"
     },
@@ -7585,11 +7585,6 @@
       "providerId": "vbskycn",
       "tvgId": "浙江钱江都市",
       "name": "浙江钱江都市"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "浙江钱江都市",
-      "name": "钱江都市"
     },
     {
       "providerId": "vbskycn",
@@ -7718,6 +7713,16 @@
     },
     {
       "providerId": "vbskycn",
+      "tvgId": "绍兴公共",
+      "name": "绍兴公共"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "绍兴公共",
+      "name": "绍兴电视台公共"
+    },
+    {
+      "providerId": "vbskycn",
       "tvgId": "缙云新闻综合",
       "name": "缙云新闻综合"
     },
@@ -7770,6 +7775,11 @@
       "providerId": "vbskycn",
       "tvgId": "苏州社会经济",
       "name": "苏州社会经济"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "荆门新闻综合",
+      "name": "荆门新闻综合"
     },
     {
       "providerId": "vbskycn",
@@ -7935,11 +7945,6 @@
       "providerId": "vbskycn",
       "tvgId": "镇江新闻综合",
       "name": "镇江新闻综合"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "长子综合",
-      "name": "长子综合"
     },
     {
       "providerId": "vbskycn",
