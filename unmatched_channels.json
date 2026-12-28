@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T01:17:19.227034+00:00",
+  "generatedAt": "2026-12-28T11:45:30.133744+00:00",
   "items": [
     {
       "providerId": "aptv",
@@ -353,8 +353,8 @@
     },
     {
       "providerId": "chinaiptv",
-      "tvgId": "CGTN-News",
-      "name": "CGNT 新闻频道"
+      "tvgId": "CGTN",
+      "name": "CGNT 记录频道"
     },
     {
       "providerId": "chinaiptv",
@@ -6599,6 +6599,11 @@
     {
       "providerId": "vbskycn",
       "tvgId": "1",
+      "name": "浙江民生休闲"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "1",
       "name": "浙江钱江频道"
     },
     {
@@ -6708,6 +6713,11 @@
     },
     {
       "providerId": "vbskycn",
+      "tvgId": "2",
+      "name": "浙江教科影视"
+    },
+    {
+      "providerId": "vbskycn",
       "tvgId": "2000年春晚",
       "name": "2000年春晚"
     },
@@ -6770,6 +6780,16 @@
       "providerId": "vbskycn",
       "tvgId": "2018年春晚",
       "name": "2018年春晚"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "4",
+      "name": "浙江少儿"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "5",
+      "name": "浙江国际"
     },
     {
       "providerId": "vbskycn",
@@ -6958,11 +6978,6 @@
     },
     {
       "providerId": "vbskycn",
-      "tvgId": "兵团五师双河影",
-      "name": "兵团五师双河影"
-    },
-    {
-      "providerId": "vbskycn",
       "tvgId": "兵团五师双河新闻综合",
       "name": "兵团五师双河新闻综合"
     },
@@ -7123,6 +7138,11 @@
     },
     {
       "providerId": "vbskycn",
+      "tvgId": "奎屯汉语",
+      "name": "奎屯汉语"
+    },
+    {
+      "providerId": "vbskycn",
       "tvgId": "妙手仁心",
       "name": "妙手仁心"
     },
@@ -7263,11 +7283,6 @@
     },
     {
       "providerId": "vbskycn",
-      "tvgId": "成龙电影",
-      "name": "成龙电影"
-    },
-    {
-      "providerId": "vbskycn",
       "tvgId": "战争电影",
       "name": "战争电影"
     },
@@ -7344,7 +7359,7 @@
     {
       "providerId": "vbskycn",
       "tvgId": "更新时间",
-      "name": "2026-12-28 06:06:34"
+      "name": "2026-12-28 18:07:49"
     },
     {
       "providerId": "vbskycn",
@@ -7420,6 +7435,16 @@
       "providerId": "vbskycn",
       "tvgId": "武侠电影",
       "name": "武侠电影"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "武进新闻",
+      "name": "武进新闻"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "武进生活",
+      "name": "武进生活"
     },
     {
       "providerId": "vbskycn",
@@ -7513,23 +7538,8 @@
     },
     {
       "providerId": "vbskycn",
-      "tvgId": "浙江国际",
-      "name": "浙江国际"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "浙江少儿",
-      "name": "浙江少儿"
-    },
-    {
-      "providerId": "vbskycn",
       "tvgId": "浙江教科",
       "name": "浙江教科"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "浙江教科影视",
-      "name": "浙江教科影视"
     },
     {
       "providerId": "vbskycn",
@@ -7550,11 +7560,6 @@
       "providerId": "vbskycn",
       "tvgId": "浙江民生",
       "name": "浙江民生"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "浙江民生休闲",
-      "name": "浙江民生休闲"
     },
     {
       "providerId": "vbskycn",
@@ -7583,7 +7588,7 @@
     },
     {
       "providerId": "vbskycn",
-      "tvgId": "浙江钱江都市",
+      "tvgId": "浙江钱江",
       "name": "浙江钱江"
     },
     {
@@ -7720,16 +7725,6 @@
       "providerId": "vbskycn",
       "tvgId": "笑看风云",
       "name": "笑看风云"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "绍兴公共",
-      "name": "绍兴公共"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "绍兴公共",
-      "name": "绍兴电视台公共"
     },
     {
       "providerId": "vbskycn",
@@ -7995,6 +7990,11 @@
       "providerId": "vbskycn",
       "tvgId": "韩国EBS少儿",
       "name": "韩国EBS少儿"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "音乐欣赏",
+      "name": "音乐欣赏"
     },
     {
       "providerId": "vbskycn",
