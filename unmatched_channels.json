@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T19:51:05.856466+00:00",
+  "generatedAt": "2026-12-28T01:17:19.227034+00:00",
   "items": [
     {
       "providerId": "aptv",
@@ -350,6 +350,11 @@
       "providerId": "chinaiptv",
       "tvgId": "Bloomberg TV Asia",
       "name": "Bloomberg TV Asia"
+    },
+    {
+      "providerId": "chinaiptv",
+      "tvgId": "CGTN-News",
+      "name": "CGNT 新闻频道"
     },
     {
       "providerId": "chinaiptv",
@@ -1740,6 +1745,11 @@
       "providerId": "iptv_org_cn",
       "tvgId": "HarbinComprehensiveNewsChannel.cn@SD",
       "name": "Harbin Comprehensive News Channel"
+    },
+    {
+      "providerId": "iptv_org_cn",
+      "tvgId": "HarbinLifestyleChannel.cn@SD",
+      "name": "Harbin Lifestyle Channel"
     },
     {
       "providerId": "iptv_org_cn",
@@ -6763,6 +6773,11 @@
     },
     {
       "providerId": "vbskycn",
+      "tvgId": "AMC音乐",
+      "name": "AMC音乐"
+    },
+    {
+      "providerId": "vbskycn",
       "tvgId": "CGTN",
       "name": "CGTN"
     },
@@ -7329,7 +7344,7 @@
     {
       "providerId": "vbskycn",
       "tvgId": "更新时间",
-      "name": "2026-12-28 00:09:03"
+      "name": "2026-12-28 06:06:34"
     },
     {
       "providerId": "vbskycn",
@@ -7405,16 +7420,6 @@
       "providerId": "vbskycn",
       "tvgId": "武侠电影",
       "name": "武侠电影"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "武进新闻",
-      "name": "武进新闻"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "武进生活",
-      "name": "武进生活"
     },
     {
       "providerId": "vbskycn",
@@ -7590,6 +7595,11 @@
       "providerId": "vbskycn",
       "tvgId": "海宁新闻综合",
       "name": "海宁新闻综合"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "海绵宝宝",
+      "name": "海绵宝宝"
     },
     {
       "providerId": "vbskycn",
@@ -7948,6 +7958,11 @@
     },
     {
       "providerId": "vbskycn",
+      "tvgId": "长子综合",
+      "name": "长子综合"
+    },
+    {
+      "providerId": "vbskycn",
       "tvgId": "长白山电视台",
       "name": "长白山电视台"
     },
@@ -7980,11 +7995,6 @@
       "providerId": "vbskycn",
       "tvgId": "韩国EBS少儿",
       "name": "韩国EBS少儿"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "音乐欣赏",
-      "name": "音乐欣赏"
     },
     {
       "providerId": "vbskycn",
@@ -12789,7 +12799,7 @@
     {
       "providerId": "zwc_alive",
       "tvgId": "",
-      "name": "[session-484e0085]"
+      "name": "[session-a84c1b87]"
     }
   ]
 }
