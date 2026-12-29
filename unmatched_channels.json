@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T07:18:42.367523+00:00",
+  "generatedAt": "2026-12-29T17:21:37.413880+00:00",
   "items": [
     {
       "providerId": "aptv",
@@ -353,11 +353,6 @@
     },
     {
       "providerId": "chinaiptv",
-      "tvgId": "CGTN-News",
-      "name": "CGNT 新闻频道"
-    },
-    {
-      "providerId": "chinaiptv",
       "tvgId": "CTi News",
       "name": "CTi News"
     },
@@ -568,6 +563,11 @@
     },
     {
       "providerId": "chinaiptv",
+      "tvgId": "湖南都市",
+      "name": "湖南都市"
+    },
+    {
+      "providerId": "chinaiptv",
       "tvgId": "澳门卫视",
       "name": "澳门卫视"
     },
@@ -575,11 +575,6 @@
       "providerId": "chinaiptv",
       "tvgId": "金鹰卡通",
       "name": "金鹰卡通"
-    },
-    {
-      "providerId": "chinaiptv",
-      "tvgId": "金鹰纪实频道",
-      "name": "金鹰纪实频道"
     },
     {
       "providerId": "chinaiptv",
@@ -6669,6 +6664,11 @@
     {
       "providerId": "vbskycn",
       "tvgId": "1",
+      "name": "电影谍战"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "1",
       "name": "电影谍战片"
     },
     {
@@ -6878,6 +6878,11 @@
     },
     {
       "providerId": "vbskycn",
+      "tvgId": "云南娱乐",
+      "name": "云南娱乐"
+    },
+    {
+      "providerId": "vbskycn",
       "tvgId": "云南都市",
       "name": "云南都市"
     },
@@ -6905,6 +6910,11 @@
       "providerId": "vbskycn",
       "tvgId": "人间卫视",
       "name": "人间卫视"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "任丘综合",
+      "name": "任丘综合"
     },
     {
       "providerId": "vbskycn",
@@ -6965,6 +6975,11 @@
       "providerId": "vbskycn",
       "tvgId": "刑事侦缉档案",
       "name": "刑事侦缉档案"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "刘德华电影",
+      "name": "刘德华电影"
     },
     {
       "providerId": "vbskycn",
@@ -7085,11 +7100,6 @@
       "providerId": "vbskycn",
       "tvgId": "大时代",
       "name": "大时代"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "天祝综合",
-      "name": "天祝综合"
     },
     {
       "providerId": "vbskycn",
@@ -7344,7 +7354,7 @@
     {
       "providerId": "vbskycn",
       "tvgId": "更新时间",
-      "name": "2026-12-29 12:06:56"
+      "name": "2026-12-30 00:08:10"
     },
     {
       "providerId": "vbskycn",
@@ -7375,6 +7385,11 @@
       "providerId": "vbskycn",
       "tvgId": "松阳综合",
       "name": "松阳综合"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "林正英电影",
+      "name": "林正英电影"
     },
     {
       "providerId": "vbskycn",
@@ -7435,6 +7450,11 @@
       "providerId": "vbskycn",
       "tvgId": "江夏新闻综合",
       "name": "江夏新闻综合"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "江津新闻",
+      "name": "江津新闻"
     },
     {
       "providerId": "vbskycn",
@@ -7593,11 +7613,6 @@
     },
     {
       "providerId": "vbskycn",
-      "tvgId": "海绵宝宝",
-      "name": "海绵宝宝"
-    },
-    {
-      "providerId": "vbskycn",
       "tvgId": "清河经济综艺",
       "name": "清河经济综艺"
     },
@@ -7665,6 +7680,16 @@
       "providerId": "vbskycn",
       "tvgId": "甄子丹电影",
       "name": "甄子丹电影"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "甘孜综合",
+      "name": "甘孜综合"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "番禺综合",
+      "name": "番禺综合"
     },
     {
       "providerId": "vbskycn",
@@ -7770,6 +7795,11 @@
       "providerId": "vbskycn",
       "tvgId": "苏州社会经济",
       "name": "苏州社会经济"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "荆门新闻综合",
+      "name": "荆门新闻综合"
     },
     {
       "providerId": "vbskycn",
@@ -7938,11 +7968,6 @@
     },
     {
       "providerId": "vbskycn",
-      "tvgId": "长子综合",
-      "name": "长子综合"
-    },
-    {
-      "providerId": "vbskycn",
       "tvgId": "长白山电视台",
       "name": "长白山电视台"
     },
@@ -7975,6 +8000,11 @@
       "providerId": "vbskycn",
       "tvgId": "韩国EBS少儿",
       "name": "韩国EBS少儿"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "音乐欣赏",
+      "name": "音乐欣赏"
     },
     {
       "providerId": "vbskycn",
