@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T17:21:37.413880+00:00",
+  "generatedAt": "2026-12-29T23:44:52.325427+00:00",
   "items": [
     {
       "providerId": "aptv",
@@ -6703,6 +6703,11 @@
     },
     {
       "providerId": "vbskycn",
+      "tvgId": "2",
+      "name": "浙江教科影视"
+    },
+    {
+      "providerId": "vbskycn",
       "tvgId": "2000年春晚",
       "name": "2000年春晚"
     },
@@ -6765,6 +6770,11 @@
       "providerId": "vbskycn",
       "tvgId": "2018年春晚",
       "name": "2018年春晚"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "78",
+      "name": "广东民生"
     },
     {
       "providerId": "vbskycn",
@@ -6938,11 +6948,6 @@
     },
     {
       "providerId": "vbskycn",
-      "tvgId": "余杭综合",
-      "name": "余杭综合"
-    },
-    {
-      "providerId": "vbskycn",
       "tvgId": "倚天屠龙记",
       "name": "倚天屠龙记"
     },
@@ -7103,6 +7108,11 @@
     },
     {
       "providerId": "vbskycn",
+      "tvgId": "天祝综合",
+      "name": "天祝综合"
+    },
+    {
+      "providerId": "vbskycn",
       "tvgId": "天龙八部",
       "name": "天龙八部"
     },
@@ -7218,7 +7228,7 @@
     },
     {
       "providerId": "vbskycn",
-      "tvgId": "庆元综合",
+      "tvgId": "庆元新闻综合",
       "name": "庆元综合"
     },
     {
@@ -7283,11 +7293,6 @@
     },
     {
       "providerId": "vbskycn",
-      "tvgId": "数码时代",
-      "name": "数码时代"
-    },
-    {
-      "providerId": "vbskycn",
       "tvgId": "文成新闻综合",
       "name": "文成新闻综合"
     },
@@ -7343,18 +7348,13 @@
     },
     {
       "providerId": "vbskycn",
-      "tvgId": "普陀新闻综合",
-      "name": "普陀新闻综合"
-    },
-    {
-      "providerId": "vbskycn",
       "tvgId": "普陀电视台",
       "name": "普陀电视台"
     },
     {
       "providerId": "vbskycn",
       "tvgId": "更新时间",
-      "name": "2026-12-30 00:08:10"
+      "name": "2026-12-30 06:06:13"
     },
     {
       "providerId": "vbskycn",
@@ -7375,6 +7375,11 @@
       "providerId": "vbskycn",
       "tvgId": "来宾综合",
       "name": "来宾综合"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "杭州余杭综合",
+      "name": "余杭综合"
     },
     {
       "providerId": "vbskycn",
@@ -7428,16 +7433,6 @@
     },
     {
       "providerId": "vbskycn",
-      "tvgId": "武进新闻",
-      "name": "武进新闻"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "武进生活",
-      "name": "武进生活"
-    },
-    {
-      "providerId": "vbskycn",
       "tvgId": "永嘉新闻综合",
       "name": "永嘉新闻综合"
     },
@@ -7450,11 +7445,6 @@
       "providerId": "vbskycn",
       "tvgId": "江夏新闻综合",
       "name": "江夏新闻综合"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "江津新闻",
-      "name": "江津新闻"
     },
     {
       "providerId": "vbskycn",
@@ -7543,11 +7533,6 @@
     },
     {
       "providerId": "vbskycn",
-      "tvgId": "浙江教科影视",
-      "name": "浙江教科影视"
-    },
-    {
-      "providerId": "vbskycn",
       "tvgId": "浙江教育",
       "name": "浙江教育"
     },
@@ -7610,6 +7595,11 @@
       "providerId": "vbskycn",
       "tvgId": "海宁新闻综合",
       "name": "海宁新闻综合"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "海绵宝宝",
+      "name": "海绵宝宝"
     },
     {
       "providerId": "vbskycn",
@@ -7738,7 +7728,7 @@
     },
     {
       "providerId": "vbskycn",
-      "tvgId": "绍兴电视台公共",
+      "tvgId": "绍兴公共",
       "name": "绍兴电视台公共"
     },
     {
@@ -7795,11 +7785,6 @@
       "providerId": "vbskycn",
       "tvgId": "苏州社会经济",
       "name": "苏州社会经济"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "荆门新闻综合",
-      "name": "荆门新闻综合"
     },
     {
       "providerId": "vbskycn",
@@ -7868,7 +7853,7 @@
     },
     {
       "providerId": "vbskycn",
-      "tvgId": "象山综合",
+      "tvgId": "象山新闻综合",
       "name": "象山综合"
     },
     {
@@ -7968,6 +7953,11 @@
     },
     {
       "providerId": "vbskycn",
+      "tvgId": "长子综合",
+      "name": "长子综合"
+    },
+    {
+      "providerId": "vbskycn",
       "tvgId": "长白山电视台",
       "name": "长白山电视台"
     },
@@ -8000,11 +7990,6 @@
       "providerId": "vbskycn",
       "tvgId": "韩国EBS少儿",
       "name": "韩国EBS少儿"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "音乐欣赏",
-      "name": "音乐欣赏"
     },
     {
       "providerId": "vbskycn",
@@ -12809,7 +12794,7 @@
     {
       "providerId": "zwc_alive",
       "tvgId": "",
-      "name": "[session-d14168bf]"
+      "name": "[session-764b4d98]"
     }
   ]
 }
