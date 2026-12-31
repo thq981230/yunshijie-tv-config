@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T23:42:44.689601+00:00",
+  "generatedAt": "2026-12-31T06:40:07.692144+00:00",
   "items": [
     {
       "providerId": "aptv",
@@ -575,6 +575,11 @@
       "providerId": "chinaiptv",
       "tvgId": "金鹰卡通",
       "name": "金鹰卡通"
+    },
+    {
+      "providerId": "chinaiptv",
+      "tvgId": "金鹰纪实频道",
+      "name": "金鹰纪实频道"
     },
     {
       "providerId": "chinaiptv",
@@ -6604,11 +6609,6 @@
     {
       "providerId": "vbskycn",
       "tvgId": "1",
-      "name": "浙江民生休闲"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "1",
       "name": "浙江钱江频道"
     },
     {
@@ -6820,6 +6820,11 @@
       "providerId": "vbskycn",
       "tvgId": "七台河新闻综合",
       "name": "七台河新闻综合"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "万州三峡移民",
+      "name": "万州三峡移民"
     },
     {
       "providerId": "vbskycn",
@@ -7243,8 +7248,8 @@
     },
     {
       "providerId": "vbskycn",
-      "tvgId": "强森电影",
-      "name": "强森电影"
+      "tvgId": "张掖新闻综合",
+      "name": "张掖新闻综合"
     },
     {
       "providerId": "vbskycn",
@@ -7255,11 +7260,6 @@
       "providerId": "vbskycn",
       "tvgId": "怀仁综合",
       "name": "怀仁综合"
-    },
-    {
-      "providerId": "vbskycn",
-      "tvgId": "怪兽电影",
-      "name": "怪兽电影"
     },
     {
       "providerId": "vbskycn",
@@ -7344,7 +7344,7 @@
     {
       "providerId": "vbskycn",
       "tvgId": "更新时间",
-      "name": "2026-12-31 06:08:17"
+      "name": "2026-12-31 12:10:14"
     },
     {
       "providerId": "vbskycn",
@@ -7420,6 +7420,16 @@
       "providerId": "vbskycn",
       "tvgId": "武侠电影",
       "name": "武侠电影"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "武进新闻",
+      "name": "武进新闻"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "武进生活",
+      "name": "武进生活"
     },
     {
       "providerId": "vbskycn",
@@ -7553,6 +7563,11 @@
     },
     {
       "providerId": "vbskycn",
+      "tvgId": "浙江民生休闲",
+      "name": "浙江民生休闲"
+    },
+    {
+      "providerId": "vbskycn",
       "tvgId": "浙江留学",
       "name": "浙江留学"
     },
@@ -7678,6 +7693,11 @@
     },
     {
       "providerId": "vbskycn",
+      "tvgId": "白银综合",
+      "name": "白银综合"
+    },
+    {
+      "providerId": "vbskycn",
       "tvgId": "磐石",
       "name": "磐石"
     },
@@ -7773,6 +7793,11 @@
     },
     {
       "providerId": "vbskycn",
+      "tvgId": "荆门新闻综合",
+      "name": "荆门新闻综合"
+    },
+    {
+      "providerId": "vbskycn",
       "tvgId": "荥经综合",
       "name": "荥经综合"
     },
@@ -7805,6 +7830,11 @@
       "providerId": "vbskycn",
       "tvgId": "衢江新闻综合",
       "name": "衢江新闻综合"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "西峰综合",
+      "name": "西峰综合"
     },
     {
       "providerId": "vbskycn",
@@ -7913,6 +7943,11 @@
     },
     {
       "providerId": "vbskycn",
+      "tvgId": "鉴证实录",
+      "name": "鉴证实录"
+    },
+    {
+      "providerId": "vbskycn",
       "tvgId": "铜梁综合",
       "name": "铜梁综合"
     },
@@ -7938,6 +7973,11 @@
     },
     {
       "providerId": "vbskycn",
+      "tvgId": "陀枪师姐",
+      "name": "陀枪师姐"
+    },
+    {
+      "providerId": "vbskycn",
       "tvgId": "雅安新闻综合",
       "name": "雅安新闻综合"
     },
@@ -7960,6 +8000,11 @@
       "providerId": "vbskycn",
       "tvgId": "韩国EBS少儿",
       "name": "韩国EBS少儿"
+    },
+    {
+      "providerId": "vbskycn",
+      "tvgId": "音乐欣赏",
+      "name": "音乐欣赏"
     },
     {
       "providerId": "vbskycn",
