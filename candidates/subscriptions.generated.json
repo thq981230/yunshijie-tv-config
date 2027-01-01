@@ -740,24 +740,6 @@
           "headers": {}
         },
         {
-          "id": "sub-vbskycn-cctv3-c2424981c7",
-          "channelId": "cctv3",
-          "protocol": "HLS",
-          "type": "STATIC",
-          "url": "http://gmxw.7766.org:808/hls/91/index.m3u8",
-          "priority": 25,
-          "quality": "AUTO",
-          "enabled": true,
-          "sourceClass": "COMMUNITY_SOURCE",
-          "providerId": "vbskycn",
-          "sourceProviders": [
-            "vbskycn"
-          ],
-          "matchMethod": "normalized-name",
-          "matchConfidence": 1.0,
-          "headers": {}
-        },
-        {
           "id": "sub-suxuang-cctv3-2d388f2e9c",
           "channelId": "cctv3",
           "protocol": "HLS",
@@ -8904,8 +8886,7 @@
           "sourceClass": "COMMUNITY_SOURCE",
           "providerId": "guovin",
           "sourceProviders": [
-            "guovin",
-            "vbskycn"
+            "guovin"
           ],
           "matchMethod": "normalized-name",
           "matchConfidence": 1.0,
@@ -9404,11 +9385,11 @@
       "channelId": "sat122",
       "sources": [
         {
-          "id": "sub-chinaiptv-sat122-1685b7e66f",
+          "id": "sub-chinaiptv-sat122-01cf821cc5",
           "channelId": "sat122",
           "protocol": "HLS",
           "type": "STATIC",
-          "url": "http://p2.ioioz.com/videojs.php?id=https://sjlivecdn9.cbg.cn/202701020105/app_2/_definst_/ls_2.stream/chunklist.m3u8",
+          "url": "http://p2.ioioz.com/videojs.php?id=https://sjlivecdn9.cbg.cn/202701020705/app_2/_definst_/ls_2.stream/chunklist.m3u8",
           "priority": 10,
           "quality": "AUTO",
           "enabled": true,
@@ -10027,11 +10008,11 @@
       "channelId": "sat125",
       "sources": [
         {
-          "id": "sub-chinaiptv-sat125-13e5b1b87d",
+          "id": "sub-chinaiptv-sat125-10c4e7a8f2",
           "channelId": "sat125",
           "protocol": "HLS",
           "type": "STATIC",
-          "url": "http://p2.ioioz.com/xgplayer.php?id=https://hwapi.yntv.net/ew265l/z1z6s5.m3u8",
+          "url": "https://hwapi.yntv.net/ew265l/z1z6s5.m3u8",
           "priority": 10,
           "quality": "AUTO",
           "enabled": true,
@@ -10346,11 +10327,11 @@
       "channelId": "sat127",
       "sources": [
         {
-          "id": "sub-chinaiptv-sat127-84b8e43c5a",
+          "id": "sub-chinaiptv-sat127-19be399407",
           "channelId": "sat127",
           "protocol": "HLS",
           "type": "STATIC",
-          "url": "http://stream.snrtv.com/sxbc-star-bdxzAM.m3u8",
+          "url": "http://stream.snrtv.com/sxbc-star-uHJ246.m3u8",
           "priority": 10,
           "quality": "AUTO",
           "enabled": true,
